@@ -1,0 +1,591 @@
+{
+  "schema": 1,
+  "study": "Data-driven generation of LSTM-based dynamic highway merging scenarios",
+  "interpretation": "The results support limited goal-controlled transformation of empirical merging trajectories.",
+  "repository_commit": "Resolve with git rev-parse HEAD. The manifest does not embed a self-referential commit hash.",
+  "source": {
+    "dataset_id": "8ect-6jqj",
+    "site": "us-101",
+    "source_url": "https://data.transportation.gov/resource/8ect-6jqj",
+    "acquired_at_utc": "2026-10-04T17:28:07.170870+00:00",
+    "source_rows_updated_at": 1535394233,
+    "raw_row_count": 4802933,
+    "columns": [
+      "vehicle_id",
+      "frame_id",
+      "total_frames",
+      "global_time",
+      "local_x",
+      "local_y",
+      "global_x",
+      "global_y",
+      "v_length",
+      "v_width",
+      "v_class",
+      "v_vel",
+      "v_acc",
+      "lane_id",
+      "o_zone",
+      "d_zone",
+      "int_id",
+      "section_id",
+      "direction",
+      "movement",
+      "preceding",
+      "following",
+      "space_headway",
+      "time_headway",
+      "location"
+    ],
+    "partitions": [
+      {
+        "path": "1118846978900_vehicles_0_500.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 0,
+        "vehicle_id_max_exclusive": 500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=0 and vehicle_id<500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D0+and+vehicle_id%3C500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 140235,
+        "sha256": "fd6d0a07fa142726eb0e2fcbbf28790172d3ce443f34be161f52f4aa72b51749",
+        "uncompressed_sha256": "b0e9df2f2f92779b706973074d92b94656844549ce97e370086575a720029d0e"
+      },
+      {
+        "path": "1118846978900_vehicles_1000_1500.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 1000,
+        "vehicle_id_max_exclusive": 1500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=1000 and vehicle_id<1500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D1000+and+vehicle_id%3C1500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 204937,
+        "sha256": "d5cd986e1523697c1dad5d79cb0f2d1bd3f3c5a441e26c1276fa0d1c35f850f7",
+        "uncompressed_sha256": "f67d4d31cdd290a7db7f2b35d700c3f6451a3c5b25cd528a519bd584bb452851"
+      },
+      {
+        "path": "1118846978900_vehicles_1500_2000.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 1500,
+        "vehicle_id_max_exclusive": 2000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=1500 and vehicle_id<2000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D1500+and+vehicle_id%3C2000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 209855,
+        "sha256": "c220c7340ac2015345ad3c765804840c17cf8c561e649a09ac14318717626ee4",
+        "uncompressed_sha256": "733aaeac70dc1cd0a5645ae8ace6b25618a9935fee13bb5ace3d9d3f04272e30"
+      },
+      {
+        "path": "1118846978900_vehicles_2000_2500.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 2000,
+        "vehicle_id_max_exclusive": 2500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=2000 and vehicle_id<2500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D2000+and+vehicle_id%3C2500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 189017,
+        "sha256": "bdbe21593f60e5683356819e0a22d75b2dd4b645b858bac381f929378278af18",
+        "uncompressed_sha256": "abcc801505f1c98b9e27e9b6373156619196ff28788c13b51780e681f2663a85"
+      },
+      {
+        "path": "1118846978900_vehicles_2500_3000.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 2500,
+        "vehicle_id_max_exclusive": 3000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=2500 and vehicle_id<3000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D2500+and+vehicle_id%3C3000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 270842,
+        "sha256": "e25c6a4c3ebeb3a12019078245abac0b787bdbda5e684527ced02a339f5da19c",
+        "uncompressed_sha256": "df972c24740cf25b0f5daffa941088c8a8b6082dd9151711304147e08a0d4629"
+      },
+      {
+        "path": "1118846978900_vehicles_3000_3500.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 3000,
+        "vehicle_id_max_exclusive": 3500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=3000 and vehicle_id<3500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D3000+and+vehicle_id%3C3500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 19245,
+        "sha256": "c9a23310f8f3b2d47a0bf90e3897bc43bd8a62fecfbc6bdc68b5ed1533ff087e",
+        "uncompressed_sha256": "a546ca3ae056aa8afaa6ea88b44c2aae5daa8685c3ec794497a3a6d66ec0ba42"
+      },
+      {
+        "path": "1118846978900_vehicles_500_1000.csv.gz",
+        "epoch_ms": 1118846978900,
+        "vehicle_id_min_inclusive": 500,
+        "vehicle_id_max_exclusive": 1000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118846978900 and vehicle_id>=500 and vehicle_id<1000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118846978900+and+vehicle_id%3E%3D500+and+vehicle_id%3C1000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 146467,
+        "sha256": "7eab6a3df94fbaad6cb1b320ba4bbfa48cd7509976275615380778e72bdd3703",
+        "uncompressed_sha256": "16f371b322d29b2f0462aaf39e327860a3ebbc66ec12d6051359b66bf24f0fb1"
+      },
+      {
+        "path": "1118847842000_vehicles_0_500.csv.gz",
+        "epoch_ms": 1118847842000,
+        "vehicle_id_min_inclusive": 0,
+        "vehicle_id_max_exclusive": 500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118847842000 and vehicle_id>=0 and vehicle_id<500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118847842000+and+vehicle_id%3E%3D0+and+vehicle_id%3C500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 414063,
+        "sha256": "469317d26c256db344c0c767089805545a5aa748f94677402f69a33decd63f90",
+        "uncompressed_sha256": "f82e5ff4da0d204e2cfc65d2fff0c5bfdc54b88ac72558acd520b0ac2bdcc49f"
+      },
+      {
+        "path": "1118847842000_vehicles_1000_1500.csv.gz",
+        "epoch_ms": 1118847842000,
+        "vehicle_id_min_inclusive": 1000,
+        "vehicle_id_max_exclusive": 1500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118847842000 and vehicle_id>=1000 and vehicle_id<1500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118847842000+and+vehicle_id%3E%3D1000+and+vehicle_id%3C1500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 386186,
+        "sha256": "980c93802f9b573b7525f12f6ca62c52ee5a2f1a363354baf14d9ee94720cd58",
+        "uncompressed_sha256": "11a4e1229bcc1dc7395adf2ed032b09f2da5deb4a92e0718941803a3e9200404"
+      },
+      {
+        "path": "1118847842000_vehicles_1500_2000.csv.gz",
+        "epoch_ms": 1118847842000,
+        "vehicle_id_min_inclusive": 1500,
+        "vehicle_id_max_exclusive": 2000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118847842000 and vehicle_id>=1500 and vehicle_id<2000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118847842000+and+vehicle_id%3E%3D1500+and+vehicle_id%3C2000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 371826,
+        "sha256": "e99669e8a71c8f64c401d16058db3199ead76eaec4e3ca34334d654ea2a46a27",
+        "uncompressed_sha256": "9cb37675b5ad15148f36e391714df4c29524c94175ff31555fe5c0ed20a83d07"
+      },
+      {
+        "path": "1118847842000_vehicles_2000_2500.csv.gz",
+        "epoch_ms": 1118847842000,
+        "vehicle_id_min_inclusive": 2000,
+        "vehicle_id_max_exclusive": 2500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118847842000 and vehicle_id>=2000 and vehicle_id<2500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118847842000+and+vehicle_id%3E%3D2000+and+vehicle_id%3C2500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 249855,
+        "sha256": "a80f05a935c0d5d849ef4597463ddb530ab2019d1e63bd51eeae7872dfc37c2f",
+        "uncompressed_sha256": "02f827ca2cd80eab5f1f2d8620aa1748b5490883d8e8323c3f86110b6c79e890"
+      },
+      {
+        "path": "1118847842000_vehicles_2500_3000.csv.gz",
+        "epoch_ms": 1118847842000,
+        "vehicle_id_min_inclusive": 2500,
+        "vehicle_id_max_exclusive": 3000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118847842000 and vehicle_id>=2500 and vehicle_id<3000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118847842000+and+vehicle_id%3E%3D2500+and+vehicle_id%3C3000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 56845,
+        "sha256": "a646d420e9401b96e38d4d3aee3ee7dbedc47caedcc009236cc4aa3e76e5af84",
+        "uncompressed_sha256": "a6efccf837f27eb46b3fed47ba9b54783b0ca5eff1349cecbc9a7bb5db5877b2"
+      },
+      {
+        "path": "1118847842000_vehicles_500_1000.csv.gz",
+        "epoch_ms": 1118847842000,
+        "vehicle_id_min_inclusive": 500,
+        "vehicle_id_max_exclusive": 1000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118847842000 and vehicle_id>=500 and vehicle_id<1000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118847842000+and+vehicle_id%3E%3D500+and+vehicle_id%3C1000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 628320,
+        "sha256": "78612acc131fd3a33ed24e4deb340f553412e25bffce0ddada99d9dceac7c3de",
+        "uncompressed_sha256": "dfd62b93abbf1aa6ede5f90b8046d827d97e54bfd9671adcfd0a16bce1f1f103"
+      },
+      {
+        "path": "1118848757000_vehicles_0_500.csv.gz",
+        "epoch_ms": 1118848757000,
+        "vehicle_id_min_inclusive": 0,
+        "vehicle_id_max_exclusive": 500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118848757000 and vehicle_id>=0 and vehicle_id<500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118848757000+and+vehicle_id%3E%3D0+and+vehicle_id%3C500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 391668,
+        "sha256": "12333a190da2281db119afc8822c5180c02681e65cc145e07d0732a9e1221f4d",
+        "uncompressed_sha256": "f450c744356ae91c1732e8069ff0b440482170b821b73560b1a4a44df2122d9f"
+      },
+      {
+        "path": "1118848757000_vehicles_1000_1500.csv.gz",
+        "epoch_ms": 1118848757000,
+        "vehicle_id_min_inclusive": 1000,
+        "vehicle_id_max_exclusive": 1500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118848757000 and vehicle_id>=1000 and vehicle_id<1500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118848757000+and+vehicle_id%3E%3D1000+and+vehicle_id%3C1500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 448324,
+        "sha256": "87c20efcd28424840ecd4bcfc31d7447ac13d5e4d564a96293b4da798a173a71",
+        "uncompressed_sha256": "dd9871f0b5ff532927f3e0ec623384c2757fb39085e1ddff2fcc07a4355b6732"
+      },
+      {
+        "path": "1118848757000_vehicles_1500_2000.csv.gz",
+        "epoch_ms": 1118848757000,
+        "vehicle_id_min_inclusive": 1500,
+        "vehicle_id_max_exclusive": 2000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118848757000 and vehicle_id>=1500 and vehicle_id<2000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118848757000+and+vehicle_id%3E%3D1500+and+vehicle_id%3C2000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 319838,
+        "sha256": "f8cd15cddccec963bdba806f27ed5502412554a1684f0a109bfdd768e3c427f3",
+        "uncompressed_sha256": "747848362741d768c88007c0451c283fd7bc5d857bd0463b26e82aad087dbaa1"
+      },
+      {
+        "path": "1118848757000_vehicles_2000_2500.csv.gz",
+        "epoch_ms": 1118848757000,
+        "vehicle_id_min_inclusive": 2000,
+        "vehicle_id_max_exclusive": 2500,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118848757000 and vehicle_id>=2000 and vehicle_id<2500 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118848757000+and+vehicle_id%3E%3D2000+and+vehicle_id%3C2500+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 3683,
+        "sha256": "a43ff05e8ebdd50f3d7b1c7cbcc5b8e10043730bb7ea182cf57240fe5f1da5ec",
+        "uncompressed_sha256": "647ec34f91468272205b09a55174333bbf7e5c9d1fcc410b1d80b1f5988a4509"
+      },
+      {
+        "path": "1118848757000_vehicles_500_1000.csv.gz",
+        "epoch_ms": 1118848757000,
+        "vehicle_id_min_inclusive": 500,
+        "vehicle_id_max_exclusive": 1000,
+        "query": "select vehicle_id,frame_id,total_frames,global_time,local_x,local_y,global_x,global_y,v_length,v_width,v_class,v_vel,v_acc,lane_id,o_zone,d_zone,int_id,section_id,direction,movement,preceding,following,space_headway,time_headway,location where location='us-101' and global_time-frame_id*100=1118848757000 and vehicle_id>=500 and vehicle_id<1000 order by vehicle_id,frame_id,global_time limit 1000000",
+        "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24query=select+vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cglobal_x%2Cglobal_y%2Cv_length%2Cv_width%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway%2Clocation+where+location%3D%27us-101%27+and+global_time-frame_id%2A100%3D1118848757000+and+vehicle_id%3E%3D500+and+vehicle_id%3C1000+order+by+vehicle_id%2Cframe_id%2Cglobal_time+limit+1000000",
+        "rows": 351727,
+        "sha256": "694917ebebed85c7c1c2baa4d616f463cf8a74c2c9df4d188da9d9e058e2a818",
+        "uncompressed_sha256": "c3035baaf6ccdab9f36f3e14d89bafff7e407106571b94f00319281ee81c937f"
+      }
+    ]
+  },
+  "cohort": {
+    "unique_observations": 4098933,
+    "exact_duplicate_copies": 704000,
+    "validated_recording_specific_tracks": 6101,
+    "retained_events": 328,
+    "active_events": 315,
+    "embargo": 13,
+    "window_frames": 80,
+    "sampling_interval_s": 0.1,
+    "operational_definition": "observed on-ramp-origin 7â†’6â†’5",
+    "identity": [
+      "source_dataset_id",
+      "location",
+      "global_time-100*frame_id",
+      "vehicle_id"
+    ],
+    "prior_dataset_exposure": true
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train": 169,
+      "validation": 43,
+      "outer": 103,
+      "embargo": 13
+    },
+    {
+      "fold": 2,
+      "train": 174,
+      "validation": 44,
+      "outer": 97,
+      "embargo": 13
+    },
+    {
+      "fold": 3,
+      "train": 159,
+      "validation": 41,
+      "outer": 115,
+      "embargo": 13
+    }
+  ],
+  "configuration": {
+    "dataset": "NGSIM US-101 / Socrata 8ect-6jqj",
+    "cohort": "observed 7â†’6â†’5 merge; recording-specific identity",
+    "events": 328,
+    "active": 315,
+    "embargo": 13,
+    "dt_s": 0.1,
+    "prefix_frames": 30,
+    "future_frames": 50,
+    "goal": "(Y79-Y69)/1.0s",
+    "goal_quantiles": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "prefix_quotas": [
+      17,
+      16,
+      17
+    ],
+    "primary_seed": 42,
+    "sensitivity_seeds": [
+      43,
+      44
+    ],
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 150,
+    "selected_epoch": 150,
+    "loss_weights": {
+      "position": 1.0,
+      "increment": 1.0
+    },
+    "hidden_units": [
+      128,
+      128
+    ],
+    "ridge_alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "matching_neighbors": [
+      5,
+      10,
+      20
+    ],
+    "postprocessing": "none",
+    "stages": {
+      "approach": [
+        0,
+        35
+      ],
+      "alignment": [
+        35,
+        40
+      ],
+      "merge": [
+        40,
+        41
+      ],
+      "stabilization": [
+        41,
+        80
+      ]
+    },
+    "prior_dataset_exposure": true
+  },
+  "parameters": {
+    "conditioned": 213092,
+    "unconditioned": 212580
+  },
+  "config_files": {
+    "configs/events.json": "a8fe5a4cf9a6e02b65c4373909683ef6a2a79e0d939127cd3d28db0fed723a58",
+    "configs/experiment.json": "049cd8404b08b7b8d36d9be987923894f49cabd54ed875f09f08da8e4626e257",
+    "configs/fold_assignments.csv": "2a2a073274f1b9326db348f491f759b7c16d7acb7a1aff0f01de592e461a43e0",
+    "configs/scenario_plan.csv": "f2228e5f8ec28e64dd70876cd49b785d69277c2a25c9c07f2d6b63fe4af88a7a",
+    "configs/training_statistics.json": "e13b3bf739fd0f7a5006a568f3407fef8d8c301e370c6f622751dbf76e3de3b5"
+  },
+  "software": {
+    "OS": "Windows 11 x64",
+    "Python": "3.13.7",
+    "TensorFlow": "2.21.0",
+    "Keras": "3.15.1",
+    "NumPy": "2.4.3",
+    "device": "CPU",
+    "TF_DETERMINISTIC_OPS": "1",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "TF_NUM_INTRAOP_THREADS": "1",
+    "TF_NUM_INTEROP_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "-1"
+  },
+  "baselines": {
+    "constant_velocity": "OLS frames19..29, t=0.1..5.0s",
+    "goal_aware_kinematic": "aY=(goal-vY_OLS)/4.5; TRAIN mean prefix-anchored lateral residual",
+    "conditional_ridge": "mean_Nx100_squared_scaled_offset_error + alpha*sum_coefficients_squared; unpenalized intercept; validation ADE selection; larger-alpha tie",
+    "unconditioned_lstm": "same task/training, no goal input"
+  },
+  "model_artifact_hashes": [
+    {
+      "kind": "conditioned",
+      "fold": 1,
+      "seed": 42,
+      "sha256": "29c60d991ecedb866abd9642541158bf4a7a3e3e5cc5da28375f620454cbdea9"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 1,
+      "seed": 43,
+      "sha256": "79287b82a71174a9596254bdc95e36e00c5abec127de1be034f8937fdcfc4e93"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 1,
+      "seed": 44,
+      "sha256": "930f8d724f1ae76ad864a6d223ff2a07a121671002d617de93198d815532c912"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 2,
+      "seed": 42,
+      "sha256": "a311a72612143a2c6a8fe35058467ac8d38861f66c8df5e92bc0df14b017c7bd"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 2,
+      "seed": 43,
+      "sha256": "4feb0ab121d036344bd94208348a27d7c8b735e28684bd8f295647f88716b7f8"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 2,
+      "seed": 44,
+      "sha256": "03f28ce1bdce8a5c71105b9cd51828c7f56f25703851a7d5421f4cdbcca796a7"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 3,
+      "seed": 42,
+      "sha256": "2cbe04bc4d657cb11fbee00212a42d580140151e585329d8a5923a9adf21c6fd"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 3,
+      "seed": 43,
+      "sha256": "936cb8f6021b4b82471adccfd78b6f03d69be86827de879521029cca66080a53"
+    },
+    {
+      "kind": "conditioned",
+      "fold": 3,
+      "seed": 44,
+      "sha256": "5a3a59cd646b04dcb12175888c83c8b33caf676fd14e5de3f5466c37aef6de01"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 1,
+      "seed": 42,
+      "sha256": "973f235387713884aa854e032654e7a120236fc61fe8db23d245caabc9916ba3"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 1,
+      "seed": 43,
+      "sha256": "4323bde427a5d753bba15f1c70012a6369af2ec73a3ab1217201af8d179aaf3d"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 1,
+      "seed": 44,
+      "sha256": "0b8b45ef47a73007dbf09c8482ccfe7ca9abfee461ab8a0cb9e62ce3d00abd45"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 2,
+      "seed": 42,
+      "sha256": "af310955bbe956209dff5ffb81cbc677c55471e962e80734f78e7505cd97b6ea"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 2,
+      "seed": 43,
+      "sha256": "3886e8cca9bcd8d0f8a1ae42e2fc4ec8e7671bb2f69d8d2017bdbeb205ef5d80"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 2,
+      "seed": 44,
+      "sha256": "8c5e0b92432403dd5f6c73aef6cb30fd21bce34b4df9c8beef1386aa462596dd"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 3,
+      "seed": 42,
+      "sha256": "8d5960fa016ffbd1239487aaa15e4e489584983cb9bb20d040484e39628657b5"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 3,
+      "seed": 43,
+      "sha256": "f55a033a2944528c0381f8872caeca030b3ecb9e1fe684c6ed2793ba45fb8922"
+    },
+    {
+      "kind": "unconditioned",
+      "fold": 3,
+      "seed": 44,
+      "sha256": "b5d17858e7e29b93ac6b748c9d7d96c40641471b922482164716fa2ba9643295"
+    },
+    {
+      "kind": "ridge",
+      "fold": 1,
+      "alpha": 0.01,
+      "sha256": "e9ac1c4e3565e3ada47258acc888e98aa2ce39c7a649d76a1bdc531148f2b7ee"
+    },
+    {
+      "kind": "ridge",
+      "fold": 2,
+      "alpha": 0.01,
+      "sha256": "e8b704395b7b0552a15b7abd9822eee79b87856f28a0d3eb59ce8429b40f0d95"
+    },
+    {
+      "kind": "ridge",
+      "fold": 3,
+      "alpha": 0.01,
+      "sha256": "1c0b2a0bcc2ed7f047ca9bfbc5540839d1e27ac47244193de0798d530c992d3f"
+    }
+  ],
+  "result_files": {
+    "results/conditioning_comparisons.csv": "2424517067de463d9687e6e2d6a4ddca345eefeb4094bb1040aaabd5249204b4",
+    "results/context_diagnostics.csv": "0dcfff10858cd49f6bd3631d78ef0c628f0f309bf0075bc1e0c2b2a628555406",
+    "results/control_responsiveness.csv": "dae9025988e3aa0f0e5c0783d1b37a909ae5e3d82de79fc1fa9b2c215578ecc8",
+    "results/factual_by_recording.csv": "44393c7d5410d7f57bc3ff314c54baf143e221849f060cd12dc8acd0ad1fdd77",
+    "results/factual_metrics.csv": "f5d785888f21ed68a6abf071a21934a4048645f6072076fcbf7cc06b56fecc62",
+    "results/factual_physical_diagnostics.csv": "59cb594882cedd029bb5347beebc798fc5a9b877f9c7d25114c90ec4d9295b0e",
+    "results/factual_seed_sensitivity.csv": "a72bd39ecf52a64e489cc00bbfc5658193d33ee3d02c0c7fb6baea3e2e0c7bec",
+    "results/physical_by_goal_rank.csv": "9b4e0b9f30e150c450bea99105f362190e01f8548fdfaa08f431678f7072139b",
+    "results/prefix_controllability_primary.csv": "2cb4f9e1ee90accb5ab0b3bdce48b8972c88741fd890d41f7887d531fd2dcae8",
+    "results/scenario_accounting.csv": "3951981375fb951e4dcdd2cae5c54b5199852e707ea6aa7a7cb58266102d6a48",
+    "results/seed_sensitivity.csv": "20cc204a026361906cf5718b2b7a4ccc4e4140b044c526e55e9a43a3d21dc6e9"
+  },
+  "implementation_files": {
+    "autonomous_scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "autonomous_scenarios/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "autonomous_scenarios/evaluation/analyze_scenarios.py": "5967d7ca9ba5c099e44decff04469737ac55ab24c7aa470f010259317cd69e29",
+    "autonomous_scenarios/evaluation/context_metrics.py": "fe722c7e63b0609ac6bf2e38ebb01c40b6af4225414c9022ffac2ce71e6ae3c5",
+    "autonomous_scenarios/evaluation/control_metrics.py": "6e23e6d3a92a0986f30c899dc337fe73d6d564ac0e815e7dc461ab7f20cf510d",
+    "autonomous_scenarios/evaluation/evaluate_models.py": "ee9ae1f34a12705392b509fec1420cbbdfb6c756a237aa874b6734825af5a96f",
+    "autonomous_scenarios/evaluation/export_results.py": "86376d0145ecdfb7ed47220aa5fc985faebd4bd3fa94898ca760f53f7d91158f",
+    "autonomous_scenarios/evaluation/factual_metrics.py": "283573e0d04d52984e81704611d4268baa91e9776afa02c30706bc2392f892ba",
+    "autonomous_scenarios/evaluation/scenario_metrics.py": "db27c79b62cc1efde1d976f997f2471e9cd25ebf438902bfcf70c18d5eb7ce51",
+    "autonomous_scenarios/evaluation/statistics.py": "b8fa15a46d2b2800f85a3fca55e0b68aec9fb4d4cd6b78b914ecba77c1ea453a",
+    "autonomous_scenarios/evaluation/summarize_models.py": "c4567f5ffe45de0443587681667dfa4ee429bf80a03d0f6b12e631bd9b02ef38",
+    "autonomous_scenarios/evaluation/trajectory_metrics.py": "142948a706592ce9e3b1b999527b89cd153fb161dfcedd4e5dc8108d5e0ca6ee",
+    "autonomous_scenarios/generation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "autonomous_scenarios/generation/generate_scenarios.py": "2b71c06376410f8a20192bc820e9b0990a6e6c2237a3c7c9439220fc13157135",
+    "autonomous_scenarios/generation/inference.py": "b9171f40b26f49855d692e3da7141b4c02195b9c0d4f330df8741fc1ec8742ed",
+    "autonomous_scenarios/generation/plan.py": "f635aa95e466c776092666e5b63153d5d8d3ac2abd04b9a94782e0ef1bf21fd8",
+    "autonomous_scenarios/generation/predict.py": "22a6c4395be3bfb331a506427171d3f66f7b66e8ed59e8a0136f445c8c0d46a1",
+    "autonomous_scenarios/preprocessing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "autonomous_scenarios/preprocessing/download_us101.py": "30340eb3b0c1a1769821aceee9c2049d02fcd623b77aa3cf0bfceddd90d6c92b",
+    "autonomous_scenarios/preprocessing/traffic_context.py": "21a16de27b466c21c425955a05fc808c648f738ad5d52d37a903e0ba4cf7a9f6",
+    "autonomous_scenarios/preprocessing/us101.py": "dff3acd9e459e985283710ef9f13324177f5507f4dd0fbcb658091a294424a76",
+    "autonomous_scenarios/preprocessing/validate_dataset.py": "7275b2e844c221ba671e322ec6697da914484bdfce2f9392e2a4a135e44532ac",
+    "autonomous_scenarios/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "autonomous_scenarios/training/artifacts.py": "1b205014e324775ec33a4e02bf35028f2ee56f56563287ec86ccd0ed655ce8ea",
+    "autonomous_scenarios/training/baselines.py": "f06d90a2a4f6633c522570c1629e610469de0d17f6694532e9b8dc6380109176",
+    "autonomous_scenarios/training/data.py": "a715a3324e4a557f5e9da4e794070df6771fdad035907597557efeb6304b43e6",
+    "autonomous_scenarios/training/dataset.py": "49ae35e4a24e9053e97931cf3b273faf34d96c4f66d0036ad2001410d123e9e3",
+    "autonomous_scenarios/training/scaling.py": "446d6c59ee82094a9fc3b4aff48bcc1e0eafd08f9e60cdb661e368bb254707eb",
+    "autonomous_scenarios/training/snapshot.py": "6b7de720cb80b238d73aaf4ebdb422c955c66e30b9ab2db9560ca073c0e62292",
+    "autonomous_scenarios/training/support.py": "962fcbe185f15c603674e0942dd0a6d7221c0fc65685cce5152b7b3cdefb35f5",
+    "autonomous_scenarios/training/train_models.py": "80d660d1646bf9dc4a35e5dbf5114aa257e867efc1a8fba301f68ef78cdab8fc",
+    "autonomous_scenarios/training/training_loop.py": "8c4cf9c2351f4f7b8e54ca69698aeb7cabe184bb7ba8ae3d63ffba247d1cda46",
+    "autonomous_scenarios/training/trajectory_model.py": "9dd44350544ace1005d32665f2a411407118a7492348bbc77bcb39634eeb3856",
+    "scripts/reproduce_experiment.ps1": "d7c4ee3ed0bc56c8e1c4c06d77f36044043a384c565af5db5a593bf3e635faca",
+    "tests/test_cohort.py": "5e96215196b47478a78db9f497a732310c70af6fdcf211bca0c6ac865e87ce76",
+    "tests/test_reproducibility.py": "010cc2e8863842d168fc388eb8cc7881a0b3f59e6e1f4eabe59cb2eda441048e",
+    "tests/test_runner.py": "18879962bc2910994374de141fd45151e9b6280b702e64d2b0168a7f54e86a4b",
+    "tests/test_snapshot.py": "184d2254f6f192e55488cdb2ddd5943312f4857505f9fb086f23951827057199",
+    "tests/test_trajectory_system.py": "061e42256c0631a0ef265d4e47f5dd17f405eee7ea3e1d767787a02c89d0e62d"
+  },
+  "numerical_equivalence": {
+    "data_views": 9,
+    "scalers_and_templates": "exact",
+    "factual_predictions": 2835,
+    "factual_summary": "exact",
+    "controlled_and_comparator_records": 1800,
+    "controlled_metric_summaries": "exact",
+    "initialization_hashes": 18,
+    "retraining_during_repository_reorganization": false,
+    "scientific_behavior_difference": "NONE",
+    "provenance_note": "Repository organization and provenance bytes changed. Dataset values, model bytes, controls, predictions and numerical summaries did not."
+  },
+  "entry_points": [
+    "scripts/reproduce_experiment.ps1",
+    "autonomous_scenarios.training.dataset",
+    "autonomous_scenarios.training.train_models",
+    "autonomous_scenarios.evaluation.evaluate_models",
+    "autonomous_scenarios.generation.generate_scenarios",
+    "autonomous_scenarios.evaluation.export_results"
+  ],
+  "tests": {
+    "framework": "unittest",
+    "passed": 103,
+    "failed": 0,
+    "skipped": 0
+  }
+}

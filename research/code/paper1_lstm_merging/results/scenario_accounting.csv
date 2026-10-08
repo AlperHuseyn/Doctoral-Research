@@ -1,0 +1,10 @@
+method,seed,attempts,complete_prefixes,finite_outputs,unique_outputs,duplicates,backward_records,strict_monotonic_prefixes
+conditioned,42,200,50,200,200,0,0,49
+conditioned,43,200,50,200,200,0,0,50
+conditioned,44,200,50,200,200,0,0,50
+unconditioned,42,200,50,200,50,150,0,0
+unconditioned,43,200,50,200,50,150,0,0
+unconditioned,44,200,50,200,50,150,0,0
+ridge,None,200,50,200,200,0,0,50
+constant_velocity,None,200,50,200,50,150,0,0
+goal_aware_kinematic,None,200,50,200,200,0,0,50
