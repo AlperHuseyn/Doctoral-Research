@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+**/data/raw/
+**/data/processed/
+**/data/prepared/
+**/runs/
+*.keras
+*.npz
+*.pkl
+*.log

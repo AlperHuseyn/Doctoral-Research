@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+# Preserve configuration/table bytes used by SHA-256 manifests.
+*.json -text
+*.csv -text
