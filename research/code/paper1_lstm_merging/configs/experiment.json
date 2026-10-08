@@ -1,0 +1,71 @@
+{
+  "dataset": "NGSIM US-101 / Socrata 8ect-6jqj",
+  "cohort": "observed 7\u21926\u21925 merge; recording-specific identity",
+  "events": 328,
+  "active": 315,
+  "embargo": 13,
+  "dt_s": 0.1,
+  "prefix_frames": 30,
+  "future_frames": 50,
+  "goal": "(Y79-Y69)/1.0s",
+  "goal_quantiles": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "prefix_quotas": [
+    17,
+    16,
+    17
+  ],
+  "primary_seed": 42,
+  "sensitivity_seeds": [
+    43,
+    44
+  ],
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "epochs": 150,
+  "selected_epoch": 150,
+  "loss_weights": {
+    "position": 1.0,
+    "increment": 1.0
+  },
+  "hidden_units": [
+    128,
+    128
+  ],
+  "ridge_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "matching_neighbors": [
+    5,
+    10,
+    20
+  ],
+  "postprocessing": "none",
+  "stages": {
+    "approach": [
+      0,
+      35
+    ],
+    "alignment": [
+      35,
+      40
+    ],
+    "merge": [
+      40,
+      41
+    ],
+    "stabilization": [
+      41,
+      80
+    ]
+  },
+  "prior_dataset_exposure": true
+}
