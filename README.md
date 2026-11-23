@@ -2,7 +2,7 @@
 
 Research code, paper documents, literature, and thesis materials.
 
-- `papers/`: existing manuscript documents and PDFs, preserved without revision.
+- [`papers/`](papers/README.md): the current revised IAREJ manuscript in Word and PDF.
 - `thesis/`: thesis structure and figures.
 - `research/datasets/`: dataset organization.
 - `research/papers/`: research literature.
