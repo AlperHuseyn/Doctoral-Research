@@ -1,0 +1,9 @@
+descriptor,source,records,Q25,median,Q75
+longitudinal_speed_m_s__mean,generated,200,10.35,11.99,13.21
+longitudinal_speed_m_s__mean,reference,1000,10.35,11.89,12.96
+longitudinal_acceleration_m_s2__RMS,generated,200,3.79,4.75,5.73
+longitudinal_acceleration_m_s2__RMS,reference,1000,1.32,1.60,1.93
+jerk_magnitude_m_s3__RMS,generated,200,63.37,79.25,96.65
+jerk_magnitude_m_s3__RMS,reference,1000,15.00,19.49,23.29
+crossing_first_time_s,generated,200,3.88,3.96,4.09
+crossing_first_time_s,reference,1000,3.91,3.95,4.01

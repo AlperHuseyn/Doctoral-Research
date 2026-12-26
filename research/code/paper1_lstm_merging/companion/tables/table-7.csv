@@ -1,0 +1,6 @@
+method,records,vY_MAE_m_s,vY_RMSE_m_s,aY_MAE_m_s2,aY_RMSE_m_s2,jY_MAE_m_s3,jY_RMSE_m_s3
+conditioned,945,0.97,1.18,4.27,5.40,64.98,80.85
+constant_velocity,315,1.58,1.82,1.38,2.19,9.91,17.06
+goal_aware_kinematic,315,0.64,0.80,1.45,2.11,9.92,17.05
+ridge,315,1.00,1.20,1.51,2.10,10.08,14.83
+unconditioned,945,1.76,2.07,4.65,5.88,71.51,89.43

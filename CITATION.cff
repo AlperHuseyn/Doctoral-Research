@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and record the Git revision used for your analysis."
+type: software
+title: "Doctoral Research: Goal-controlled highway-merging trajectories"
+authors:
+  - family-names: "Doğan"
+    given-names: "Alper Hüseyin"
+    orcid: "https://orcid.org/0000-0002-1782-0465"
+repository-code: "https://github.com/AlperHuseyn/Doctoral-Research"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Data-driven generation of LSTM-based dynamic highway merging scenarios"
+  authors:
+    - family-names: "Doğan"
+      given-names: "Alper Hüseyin"
+      orcid: "https://orcid.org/0000-0002-1782-0465"
+    - family-names: "Mumcu"
+      given-names: "Tarık Veli"
+      orcid: "https://orcid.org/0000-0002-8995-9300"
+  journal: "International Advanced Researches and Engineering Journal"
+  year: 2026
+  volume: 10
+  issue: 3
+  start: 214
+  end: 222
+  doi: "10.35860/iarej.2017860"

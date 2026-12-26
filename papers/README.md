@@ -1,7 +1,7 @@
-# Papers
+# Publications
 
-**Data-driven generation of LSTM-based dynamic highway merging scenarios**
+| Study | Authors | Journal | Resources |
+|---|---|---|---|
+| [Data-driven generation of LSTM-based dynamic highway merging scenarios](paper1_lstm_merging/) | A. H. Doğan and T. V. Mumcu | IAREJ, 2026 | [DOI](https://doi.org/10.35860/iarej.2017860) · [Software](../research/code/paper1_lstm_merging/) · [Results](../research/code/paper1_lstm_merging/docs/results.md) |
 
-- [Revised IAREJ manuscript (Word)](paper1_lstm_merging/Data_Driven_Generation_of_LSTM_Based_Dynamic_Highway_Merging_Scenarios%28IAREJ%29.docx)
-- [Revised IAREJ manuscript (anonymous PDF)](paper1_lstm_merging/Data_Driven_Generation_of_LSTM_Based_Dynamic_Highway_Merging_Scenarios.pdf)
-- [Experiment code, results, and reproducibility instructions](../research/code/paper1_lstm_merging/README.md)
+Use the journal record for the current article and bibliographic details. The repository links each study to its code, data sources and analysis.
